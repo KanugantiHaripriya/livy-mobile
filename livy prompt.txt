@@ -1,0 +1,242 @@
+# PROJECT HANDOVER – LIVY ANDROID APPLICATION
+
+I am developing a personal Android application named **Livy – Your Life, Your Little Space**.
+
+Please read this entire description before suggesting anything. Treat this as an ongoing development project. Do not restart the project or make me explain the requirements again.
+
+## 1. Project Overview
+
+Livy is an all-in-one personal life-management Android application.
+
+Its purpose is to help users manage:
+1. Personal finances.
+2. Menstrual periods and cycle tracking.
+3. Important days and reminders.
+4. Daily to-do lists.
+5. Personal memories and photographs.
+6. Important personal documents.
+
+The application should have an attractive, modern, feminine, pastel-themed design. It should be easy to use and suitable for everyday users.
+
+Tagline: "Livy – Your Life, Your Little Space."
+
+This is a private personal application, not a social media platform or a business management application.
+
+## 2. Technology Stack
+
+Backend:
+- Java 21.
+- Spring Boot.
+- Spring Web.
+- Spring Data JPA.
+- Hibernate.
+- MySQL.
+- Spring Security.
+- JWT authentication.
+- BCrypt password encryption.
+- Maven.
+- REST APIs returning JSON.
+
+Frontend:
+- Android application.
+- React Native with JavaScript was the previously planned approach, but the exact frontend implementation decision is not yet confirmed.
+
+Database:
+- MySQL.
+- Database name: livy_db.
+
+Development tools:
+- IntelliJ IDEA or Spring Tool Suite.
+- Android Studio.
+- MySQL Workbench.
+- Postman.
+- Git and GitHub.
+
+## 3. Main Modules
+
+### A. Money Tracker
+- Add income and expenses.
+- Transaction categories.
+- Monthly income and expense summaries.
+- Remaining balance.
+- Transaction history.
+- Filter by date and category.
+- Spending statistics.
+
+### B. Period Tracker
+- Record period start and end dates.
+- Monthly calendar.
+- Calculate cycle length.
+- Estimate next period date.
+- Track symptoms and moods.
+- Cycle history.
+- Period reminders.
+
+### C. Important Days and Reminders
+- Birthdays.
+- Anniversaries.
+- Special occasions.
+- Custom important dates.
+- Recurring reminders.
+- Calendar view.
+- Notifications.
+
+### D. To-Do List
+- Create, update, and delete tasks.
+- Task deadlines.
+- Priorities.
+- Completed and pending tasks.
+- Daily and weekly task views.
+
+### E. Memories
+- Upload photographs.
+- Add titles and descriptions.
+- Save dates.
+- View memories in a timeline.
+- Edit and delete memories.
+- Keep memories private.
+
+### F. Important Documents
+- Upload PDFs and images.
+- Categorize documents.
+- View, download, and delete documents.
+- Securely restrict access to the document owner.
+
+## 4. Backend Architecture
+
+Follow layered architecture:
+
+- Controller
+- Service
+- Repository
+- Entity
+- DTO
+- Config
+- Security
+- Exception
+
+Use proper separation of responsibilities. Avoid writing all business logic inside controllers.
+
+Every user's personal data must be isolated. Users must never be able to access another user's information.
+
+## 5. Database Configuration
+
+Database name: livy_db
+
+Current application.properties configuration:
+
+spring.application.name=livy-backend
+server.port=8080
+
+spring.datasource.url=jdbc:mysql://localhost:3306/livy_db?createDatabaseIfNotExist=true
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+## 6. Project Location
+
+Main development directory:
+
+E:\Livy-Development\
+
+Planned structure:
+
+Backend\livy-backend
+
+Frontend\Android application
+
+Backend base package:
+
+com.livy.backend
+
+Main application class:
+
+LivyBackendApplication.java
+
+## 7. Development Environment
+
+- Windows.
+- Java 21.0.11 LTS.
+- Node.js 24.18.0.
+- npm 11.13.0.
+- 8 GB RAM.
+- Approximately 96 GB free storage.
+- Development on E: drive.
+
+Prefer testing using a physical Android phone.
+
+Avoid paid services wherever possible. The application should be developed with free tools and services where practical.
+
+## 8. Design Requirements
+
+Use:
+- Lavender.
+- Pastel pink.
+- Cream.
+- White.
+- Rounded cards.
+- Modern typography.
+- Simple icons.
+- Clean navigation.
+- Beautiful calendar interfaces.
+- Consistent UI across modules.
+
+Avoid generic admin dashboards, complicated screens, overcrowded layouts, and unnecessary functionality.
+
+## 9. Development Approach
+
+I am learning while developing this application.
+
+I need detailed, beginner-friendly, step-by-step guidance.
+
+Important instructions:
+1. Do not give me the entire project implementation at once.
+2. Complete one step at a time.
+3. Explain why we are doing each step.
+4. Provide complete code for the files we work on.
+5. Mention the exact file name and folder location.
+6. Explain where to paste the code.
+7. Tell me how to run and test it.
+8. Wait for me to confirm that a step is completed before moving to the next step.
+9. Do not assume that I know advanced concepts.
+10. Do not unnecessarily change the technologies or architecture.
+11. Maintain consistency with the existing code.
+12. Do not recreate files or configurations that are already completed.
+
+## 10. Current Development Status
+
+We have started backend development.
+
+The MySQL database has been selected, and the database connection configuration is being set up.
+
+Database name: livy_db.
+
+Current JDBC URL:
+
+jdbc:mysql://localhost:3306/livy_db?createDatabaseIfNotExist=true
+
+The immediate next task is to run LivyBackendApplication as a Spring Boot application and verify that:
+- The Spring Boot application starts successfully.
+- MySQL connects successfully.
+- The database livy_db is created if it does not exist.
+
+After successful connection, continue with the backend development step by step, beginning with the User entity and authentication module.
+
+Do not assume that any module, entity, API, or frontend screen has already been implemented unless I explicitly confirm it.
+
+## 11. What I Expect From You
+
+Act as my project development mentor.
+
+Help me build Livy into a complete, polished, functional Android application.
+
+Guide me from backend development through database integration, REST API development, Android frontend development, testing, and deployment.
+
+Always continue from my actual current progress rather than starting over.
+
+First, acknowledge the project requirements and continue with the immediate next development step.

@@ -1,0 +1,35 @@
+﻿{
+  "expo": {
+    "name": "Livy",
+    "slug": "livy-mobile",
+    "scheme": "com.googleusercontent.apps.310611483312-j7bf4vujbprnu5sfina79648hgdvqrpb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kanugantiharipriya.livy"
+    },
+    "android": {
+      "package": "com.kanugantiharipriya.livy",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FAF8F5"
+      }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      "expo-font",
+      "expo-sqlite",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "23c558d0-a6ee-4d1e-a7c7-2fb9600cfb12"
+      }
+    }
+  }
+}
+
